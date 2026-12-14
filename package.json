@@ -42,7 +42,7 @@
 		"widont": "^0.3.3"
 	},
 	"dependencies": {
-		"@11ty/eleventy-plugin-syntaxhighlight": "^4.1.0",
+		"@11ty/eleventy-plugin-syntaxhighlight": "^5.0.2",
 		"@types/markdown-it": "^12.2.3",
 		"bufferutil": "^4.0.3",
 		"clean-css": "^4.2.3",
